@@ -1,0 +1,31 @@
+
+const PATH = {
+    home:"/",
+    login:"/login",
+    stacks:"/stacks",
+    stacksCreate:"/stacks/create",
+    stacksMore:"/stacks/:stackId",
+    stacksUpdate:"/stacks/:stackId/update",
+    stacksCreateByGroup:"/stacks/:stackId/create",
+    teachers:"/teachers",
+    students:"/students",
+    groups:"/groups",
+    groupsCreate:"/groups/create",
+    groupsMore:"/groups/:groupId",
+    groupsUpdate:"/groups/:groupId/update",
+    rooms:"/rooms",
+    teachersMore:"/teachers/:teacherId",
+    teachersCreate:"/teachers/create",
+    teachersUpdate:"/teachers/:teacherId/update",
+    teachersCrud:"/teachers-crud",
+    studentsMore:"/students/:studentId",
+    studentsCreate:"/students/create",
+    studentsUpdate:"/students/:studentId/update",
+    studentsCrud:"/students-crud",
+    roomsMore:"/rooms/:roomId",
+    roomsCreate:"/rooms/create",
+    roomsUpdate:"/rooms/:roomId/update",
+    roomsCrud:"/rooms-crud",
+}
+
+export default PATH
